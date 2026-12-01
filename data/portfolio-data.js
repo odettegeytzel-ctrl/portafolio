@@ -66,7 +66,7 @@ export const projects = [
 export const experience = [
   { type: 'Experiencia profesional', items: [
     { title: 'Desarrolladora Python · Automatización — Global Motors México', detail: 'Octubre 2026 – actualidad · Remoto. Reparación y mejora de un bot en Python y Selenium que acepta ofertas de viajes de transporte en el portal de un cliente, con inicio de sesión de Microsoft y aprobación por Authenticator. Panel web en PHP y JavaScript para que tres operadores remotos inicien, detengan y supervisen el bot por turnos, entorno de pruebas en Docker que replica el servidor de producción y diagnóstico de fallas a partir de logs.' },
-    { title: 'Soporte TI · Infraestructura — Plastika', detail: 'Enero 2026 – actualidad · Puebla. Soporte a usuarios, instalación de kioscos y equipos, diagnóstico de conectividad, administración de red con MikroTik y SwOS, levantamiento y documentación de red, cableado y control de acceso por MAC.' },
+    { title: 'Soporte TI · Infraestructura — Plastika', detail: 'Enero 2026 – actualidad · Puebla · Remoto. Soporte a usuarios (asistencia remota y, ocasionalmente, en sitio), instalación de kioscos y equipos, diagnóstico de conectividad, administración de red con MikroTik y SwOS, levantamiento y documentación de red, cableado y control de acceso por MAC.' },
     { title: 'Practicante de ingeniería — TV Azteca', detail: 'Abril 2023 – noviembre 2024 · Puebla. Soporte técnico y mantenimiento de equipos, infraestructura técnica y operación de cabina master, ponchado y manejo de cableado.' }
   ] },
   { type: 'Proyectos técnicos', items: [
