@@ -19,7 +19,7 @@ export const stack = [
   { category: 'Cloud / Deployment', items: ['Vercel', 'AWS'] }
 ];
 
-// El proyecto destacado (RemoteAdmin) tiene su propia sección. Aquí van los demás.
+// El proyecto destacado (VEYRA) tiene su propia sección. Aquí van los demás.
 // image: ruta a una captura. Sin image, la tarjeta muestra una vista previa en vivo de demoUrl.
 // Los botones solo aparecen si hay demoUrl / repoUrl.
 // placeholder: true muestra una tarjeta vacía lista para completar.
@@ -77,7 +77,7 @@ export const experience = [
     { title: 'Practicante de ingeniería — TV Azteca', detail: 'Abril 2023 – noviembre 2024 · Puebla. Soporte técnico y mantenimiento de equipos, infraestructura técnica y operación de cabina master, ponchado y manejo de cableado.' }
   ] },
   { type: 'Proyectos técnicos', items: [
-    { title: 'RemoteAdmin', detail: 'Plataforma de administración y monitoreo remoto de equipos Windows: inventario, alertas, grabación de pantalla y control remoto. Python, FastAPI, WebSockets, SQLite.' },
+    { title: 'VEYRA (antes RemoteAdmin)', detail: 'Plataforma de administración y monitoreo remoto de equipos Windows: inventario, alertas, grabación de pantalla y control remoto. Python, FastAPI, WebSockets, SQLite.' },
     { title: 'Dashboard de ventas', detail: 'Modelo estrella en Power BI con Power Query y más de 20 medidas DAX (año contra año, acumulado, ranking y metas con semáforo) sobre 50 mil transacciones. Tablero web publicado en Vercel.' },
     { title: 'NetworkAdmin · en desarrollo', detail: 'Herramienta de monitoreo y diagnóstico de red con Python y FastAPI: obtención de IP, MAC e interfaces y detección de dispositivos conectados.' },
     { title: 'Digitalización de pirómetros industriales · en desarrollo', detail: 'Análisis de equipos con comunicación RS485 y diseño de una solución con ESP32-S3 para identificar cada equipo y consultar sus datos por red.' },

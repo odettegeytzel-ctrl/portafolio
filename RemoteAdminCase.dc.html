@@ -13,7 +13,7 @@
       <div style="display:flex;gap:10px;align-items:center;font:500 12px 'JetBrains Mono',monospace;color:#7fdca4;letter-spacing:.06em;text-transform:uppercase">
         <span style="width:6px;height:6px;border-radius:50%;background:#7fdca4"></span>Proyecto destacado
       </div>
-      <h3 style="margin:0;font:700 clamp(32px,4vw,44px)/1.05 'Manrope',sans-serif;letter-spacing:-.03em;color:#ecebe8">RemoteAdmin</h3>
+      <h3 style="margin:0;font:700 clamp(32px,4vw,44px)/1.05 'Manrope',sans-serif;letter-spacing:-.03em;color:#ecebe8">VEYRA</h3>
       <p style="margin:0;font:400 18px/1.55 'Manrope',sans-serif;color:#b9b8b3;text-wrap:pretty">Herramienta de administración y monitoreo de equipos que centraliza la supervisión de computadoras desde un panel web. Permite consultar el estado de los dispositivos conectados y realizar acciones de administración de manera remota.</p>
       <p style="margin:0;font:500 16px/1.55 'Manrope',sans-serif;color:#ecebe8;border-left:2px solid #7fdca4;padding:2px 0 2px 14px;text-wrap:pretty">Este proyecto demuestra experiencia en desarrollo backend, comunicación en tiempo real, integración frontend-backend, manejo de bases de datos, autenticación y construcción de herramientas de administración de sistemas.</p>
       <div style="font:500 12px 'JetBrains Mono',monospace;color:#9a9994">FUNCIONALIDADES PRINCIPALES</div>
@@ -50,7 +50,7 @@
       <a href="{{ shot.src }}" target="_blank" rel="noopener" style="display:block;border:1px solid #26272b;border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:16/10">
         <img src="{{ shot.src }}" alt="{{ shot.alt }}" style="width:100%;height:100%;object-fit:cover;object-position:top left;display:block">
       </a>
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px" role="tablist" aria-label="Capturas de RemoteAdmin">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px" role="tablist" aria-label="Capturas de VEYRA">
         <sc-for list="{{ shots }}" as="s" hint-placeholder-count="4">
           <button onClick="{{ s.select }}" role="tab" aria-selected="{{ s.on }}" style="border:1px solid {{ s.border }};border-radius:8px;padding:0;overflow:hidden;cursor:pointer;background:#fff;aspect-ratio:16/10;opacity:{{ s.op }};transition:opacity .2s,border-color .2s" style-hover="opacity:1">
             <img src="{{ s.src }}" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top left;display:block">
@@ -109,7 +109,7 @@
 class Component extends DCLogic {
   state = { i: 0, s: 0 };
   SHOTS = [
-    { src: 'assets/remoteadmin/dashboard.png', label: 'Dashboard', alt: 'Dashboard de RemoteAdmin con resumen de dispositivos online y offline' },
+    { src: 'assets/remoteadmin/dashboard.png', label: 'Dashboard', alt: 'Dashboard de VEYRA con resumen de dispositivos online y offline' },
     { src: 'assets/remoteadmin/detalle.png', label: 'Detalle del equipo', alt: 'Detalle de un equipo: hardware, memoria, almacenamiento y software instalado' },
     { src: 'assets/remoteadmin/grabaciones.png', label: 'Grabaciones', alt: 'Grabaciones de pantalla con línea de tiempo y reproductor' },
     { src: 'assets/remoteadmin/alertas.png', label: 'Alertas', alt: 'Alertas de conexión y desconexión de equipos' }

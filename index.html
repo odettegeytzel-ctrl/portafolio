@@ -9,7 +9,7 @@
 <x-dc>
 <helmet>
 <title>Odette Vazquez · Full-Stack Developer</title>
-<meta name="description" content="Portafolio de Odette Vazquez, desarrolladora Full-Stack junior. Python, FastAPI, WebSockets, JavaScript y React. Proyecto destacado: RemoteAdmin.">
+<meta name="description" content="Portafolio de Odette Vazquez, desarrolladora Full-Stack junior. Python, FastAPI, WebSockets, JavaScript y React. Proyecto destacado: VEYRA.">
 <meta property="og:title" content="Odette Vazquez · Full-Stack Developer">
 <meta property="og:description" content="Desarrolladora Full-Stack junior. Proyectos con Python, FastAPI, WebSockets y JavaScript.">
 <meta property="og:type" content="website">
@@ -65,7 +65,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #7fdca4;outline-offset:3p
   <div aria-hidden="true" style="border:1px solid #26272b;border-radius:16px;background:#141517;overflow:hidden;box-shadow:0 24px 60px -30px rgba(0,0,0,.6)">
     <div style="display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid #222326">
       <span style="width:10px;height:10px;border-radius:50%;background:#2c2e32"></span><span style="width:10px;height:10px;border-radius:50%;background:#2c2e32"></span><span style="width:10px;height:10px;border-radius:50%;background:#2c2e32"></span>
-      <span style="font:400 12px 'JetBrains Mono',monospace;color:#6f6e6a;margin-left:10px">remoteadmin — server</span>
+      <span style="font:400 12px 'JetBrains Mono',monospace;color:#6f6e6a;margin-left:10px">veyra — server</span>
     </div>
     <div style="padding:20px;font:400 13px/1.9 'JetBrains Mono',monospace;min-height:228px">
       <sc-for list="{{ termLines }}" as="ln" hint-placeholder-count="0">
@@ -84,7 +84,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #7fdca4;outline-offset:3p
   <div style="grid-column:span 2;min-width:min(100%,480px);display:flex;flex-direction:column;gap:20px;font:400 18px/1.7 'Manrope',sans-serif;color:#c4c3be">
     <p style="margin:0;text-wrap:pretty">Soy desarrolladora Full-Stack junior, egresada de la Licenciatura en Desarrollo de Software. Trabajo sobre todo con Python y FastAPI en el backend, y con JavaScript y React en el frontend.</p>
     <p style="margin:0;text-wrap:pretty">Además trabajo en soporte TI e infraestructura de red en un entorno de manufactura (MikroTik, SwOS, cableado y documentación de red). Esa experiencia es la que me lleva a construir herramientas para administrar equipos y redes.</p>
-    <p style="margin:0;text-wrap:pretty">Mi proyecto principal, <span style="color:#ecebe8;font-weight:600">RemoteAdmin</span>, es una plataforma para administrar y monitorear equipos de forma remota. Construirlo me llevó a resolver problemas de arquitectura cliente-servidor, comunicación en tiempo real con WebSockets y autenticación.</p>
+    <p style="margin:0;text-wrap:pretty">Mi proyecto principal, <span style="color:#ecebe8;font-weight:600">VEYRA</span>, es una plataforma para administrar y monitorear equipos de forma remota. Construirlo me llevó a resolver problemas de arquitectura cliente-servidor, comunicación en tiempo real con WebSockets y autenticación.</p>
     <p style="margin:0;text-wrap:pretty">Me interesan los problemas donde el backend y la interfaz tienen que coordinarse en tiempo real. Ahora estoy aprendiendo Java y AWS para llevar mis proyectos a producción en la nube.</p>
   </div>
 </section>
@@ -278,7 +278,7 @@ class Component extends DCLogic {
       stack: d.stack || [], learning: d.learning || [], projects, hasMore: projects.length > 0, experience,
       langs, recent, ghUser: u,
       ghStatus: this.state.gh === 'loading' ? 'Cargando datos de GitHub…' : this.state.gh === 'error' ? 'No se pudo conectar con GitHub.' : `Datos en vivo de ${nRepos} repositorios públicos`,
-      raDemo: this.props.remoteAdminDemo || '', raRepo: this.props.remoteAdminRepo || '',
+      raDemo: this.props.remoteAdminDemo || 'https://remoteadmin.tail37c528.ts.net/', raRepo: this.props.remoteAdminRepo || '',
       ghUrl: 'https://github.com/' + u,
       liUrl: li ? (li.startsWith('http') ? li : 'https://' + li) : 'https://linkedin.com',
       mailto: email ? 'mailto:' + email : '#contacto', emailText: email || 'tu-correo@ejemplo.com',

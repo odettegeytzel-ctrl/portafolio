@@ -6,7 +6,7 @@ Portafolio web de desarrolladora Full-Stack junior. Muestra proyectos, stack, ex
 
 ```
 index.html                Página principal (navbar, secciones, lógica de GitHub)
-RemoteAdminCase.dc.html   Caso de estudio de RemoteAdmin: capturas y diagrama interactivo
+RemoteAdminCase.dc.html   Caso de estudio de VEYRA: capturas y diagrama interactivo
 ProjectCard.dc.html       Tarjeta reutilizable de proyecto
 data/portfolio-data.js    Datos editables: perfil, stack, proyectos, experiencia, aprendizaje
 assets/                   CV, favicon y capturas de pantalla
@@ -44,9 +44,9 @@ Todo el contenido está en `data/portfolio-data.js`:
 
 Para actualizar el CV, reemplaza `assets/cv-odette-vazquez.pdf` con el mismo nombre.
 
-## RemoteAdmin
+## VEYRA (antes RemoteAdmin)
 
-El código de RemoteAdmin es privado. La sección muestra capturas en `assets/remoteadmin/`, con los datos del equipo (nombre, usuario, IPs) reemplazados por valores genéricos. Si en algún momento hay demo o repo público, pásalos como `demo-url` y `repo-url` en la etiqueta `<dc-import name="RemoteAdminCase">` de `index.html` y los botones aparecen solos.
+El código de VEYRA es privado. La sección muestra capturas en `assets/remoteadmin/`, con los datos del equipo (nombre, usuario, IPs) reemplazados por valores genéricos. Si en algún momento hay demo o repo público, pásalos como `demo-url` y `repo-url` en la etiqueta `<dc-import name="RemoteAdminCase">` de `index.html` y los botones aparecen solos.
 
 ## GitHub en vivo
 
