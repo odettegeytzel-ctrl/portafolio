@@ -25,6 +25,13 @@ export const stack = [
 // placeholder: true muestra una tarjeta vacía lista para completar.
 export const projects = [
   {
+    name: 'Bot de ofertas de viajes · Global Motors México',
+    desc: 'Reparación y mejora de un bot en Python y Selenium que acepta ofertas de viajes de transporte en el portal de un cliente, con panel web para tres operadores remotos.',
+    problem: 'Que las ofertas se acepten en segundos, aun con competencia, sin que un operador esté mirando la pantalla, y que el equipo pueda iniciar, detener y supervisar el bot por turnos.',
+    tech: ['Python', 'Selenium', 'PHP', 'JavaScript', 'Docker', 'Linux'],
+    image: 'assets/bot-viajes.png'
+  },
+  {
     name: 'NovaPack',
     desc: 'Sitio corporativo demo para una empresa ficticia de empaque industrial.',
     problem: 'Presentar servicios y datos de contacto de una empresa B2B en un sitio claro y responsive.',
