@@ -14,6 +14,7 @@ export const stack = [
   { category: 'Backend', items: ['Python', 'FastAPI', 'APIs REST', 'WebSockets'] },
   { category: 'Bases de datos', items: ['SQLite', 'MySQL', 'SQL'] },
   { category: 'Redes e infraestructura', items: ['MikroTik / RouterOS', 'SwOS', 'LAN / Wi-Fi', 'Cableado estructurado'] },
+  { category: 'Análisis de datos', items: ['Power BI', 'DAX', 'Power Query', 'Modelado estrella'] },
   { category: 'Herramientas', items: ['Git', 'GitHub', 'VS Code', 'Vite'] },
   { category: 'Cloud / Deployment', items: ['Vercel', 'AWS'] }
 ];
@@ -49,6 +50,14 @@ export const projects = [
     demoUrl: 'https://estetica-orpin-ten.vercel.app',
     repoUrl: 'https://github.com/odettegeytzel-ctrl/estetica',
     image: 'assets/estetica.jpg'
+  },
+  {
+    name: 'Dashboard de ventas · Power BI',
+    desc: 'Análisis de 2 años de ventas (50 mil transacciones) de una cadena de 8 tiendas: ingresos, utilidad, cumplimiento de meta, productos y tipos de cliente.',
+    problem: 'Que un gerente vea en una sola pantalla cómo van las ventas, qué tiendas no llegan a la meta y qué productos dejan más utilidad.',
+    tech: ['Power BI', 'DAX', 'Power Query', 'JavaScript', 'Vercel'],
+    demoUrl: 'https://dashboard-ventas-odette.vercel.app',
+    image: 'assets/dashboard-ventas.png'
   }
   // Ejemplo de proyecto real:
   // { name: 'Nombre', desc: 'Qué es', problem: 'Qué problema resuelve', tech: ['React','Vercel'], demoUrl: 'https://…', repoUrl: 'https://github.com/…', image: 'assets/nombre.png' }
@@ -62,6 +71,7 @@ export const experience = [
   ] },
   { type: 'Proyectos técnicos', items: [
     { title: 'RemoteAdmin', detail: 'Plataforma de administración y monitoreo remoto de equipos Windows: inventario, alertas, grabación de pantalla y control remoto. Python, FastAPI, WebSockets, SQLite.' },
+    { title: 'Dashboard de ventas', detail: 'Modelo estrella en Power BI con Power Query y más de 20 medidas DAX (año contra año, acumulado, ranking y metas con semáforo) sobre 50 mil transacciones. Tablero web publicado en Vercel.' },
     { title: 'NetworkAdmin · en desarrollo', detail: 'Herramienta de monitoreo y diagnóstico de red con Python y FastAPI: obtención de IP, MAC e interfaces y detección de dispositivos conectados.' },
     { title: 'Digitalización de pirómetros industriales · en desarrollo', detail: 'Análisis de equipos con comunicación RS485 y diseño de una solución con ESP32-S3 para identificar cada equipo y consultar sus datos por red.' },
     { title: 'Emoticontrol — FEPRO BUAP 2024', detail: 'Aplicación web con MySQL que se integra con dispositivos por Bluetooth para registrar, consultar y visualizar el historial de datos.' }
