@@ -109,10 +109,10 @@
 class Component extends DCLogic {
   state = { i: 0, s: 0 };
   SHOTS = [
-    { src: 'assets/remoteadmin/dashboard.png', label: 'Dashboard', alt: 'Dashboard de VEYRA con resumen de dispositivos online y offline' },
-    { src: 'assets/remoteadmin/detalle.png', label: 'Detalle del equipo', alt: 'Detalle de un equipo: hardware, memoria, almacenamiento y software instalado' },
-    { src: 'assets/remoteadmin/grabaciones.png', label: 'Grabaciones', alt: 'Grabaciones de pantalla con línea de tiempo y reproductor' },
-    { src: 'assets/remoteadmin/alertas.png', label: 'Alertas', alt: 'Alertas de conexión y desconexión de equipos' }
+    { src: 'assets/veyra/dashboard.png', label: 'Dashboard', alt: 'Dashboard de la demo de VEYRA con resumen de dispositivos online y offline' },
+    { src: 'assets/veyra/detalle.png', label: 'Detalle del equipo', alt: 'Detalle de un equipo: hardware, memoria, almacenamiento y software instalado' },
+    { src: 'assets/veyra/grabaciones.png', label: 'Grabaciones', alt: 'Grabaciones de pantalla con línea de tiempo y reproductor' },
+    { src: 'assets/veyra/alertas.png', label: 'Alertas', alt: 'Alertas de conexión y desconexión de equipos' }
   ];
   A = [
     { label: 'Arquitectura cliente-servidor', nodes: ['agents', 'dashboard', 'ws', 'api', 'auth', 'db'], text: 'Un servidor central en FastAPI coordina todo. Los agentes y el dashboard son clientes: se conectan al servidor, nunca directamente entre sí.' },

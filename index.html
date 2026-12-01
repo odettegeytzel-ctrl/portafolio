@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://miportafolio-pi.vercel.app/">
 <link rel="canonical" href="https://miportafolio-pi.vercel.app/">
-<meta property="og:image" content="https://raw.githubusercontent.com/odettegeytzel-ctrl/portafolio/main/assets/remoteadmin/dashboard.png">
+<meta property="og:image" content="https://raw.githubusercontent.com/odettegeytzel-ctrl/portafolio/main/assets/veyra/dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -278,7 +278,7 @@ class Component extends DCLogic {
       stack: d.stack || [], learning: d.learning || [], projects, hasMore: projects.length > 0, experience,
       langs, recent, ghUser: u,
       ghStatus: this.state.gh === 'loading' ? 'Cargando datos de GitHub…' : this.state.gh === 'error' ? 'No se pudo conectar con GitHub.' : `Datos en vivo de ${nRepos} repositorios públicos`,
-      raDemo: this.props.remoteAdminDemo || 'https://remoteadmin.tail37c528.ts.net/', raRepo: this.props.remoteAdminRepo || '',
+      raDemo: this.props.remoteAdminDemo || 'https://veyra-demo-odette.vercel.app/', raRepo: this.props.remoteAdminRepo || '',
       ghUrl: 'https://github.com/' + u,
       liUrl: li ? (li.startsWith('http') ? li : 'https://' + li) : 'https://linkedin.com',
       mailto: email ? 'mailto:' + email : '#contacto', emailText: email || 'tu-correo@ejemplo.com',
