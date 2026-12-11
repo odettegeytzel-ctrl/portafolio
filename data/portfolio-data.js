@@ -80,7 +80,6 @@ export const experience = [
     { title: 'VEYRA (antes RemoteAdmin)', detail: 'Plataforma de administración y monitoreo remoto de equipos Windows: inventario, alertas, grabación de pantalla y control remoto. Python, FastAPI, WebSockets, SQLite.' },
     { title: 'Dashboard de ventas', detail: 'Modelo estrella en Power BI con Power Query y más de 20 medidas DAX (año contra año, acumulado, ranking y metas con semáforo) sobre 50 mil transacciones. Tablero web publicado en Vercel.' },
     { title: 'NetworkAdmin · en desarrollo', detail: 'Herramienta de monitoreo y diagnóstico de red con Python y FastAPI: obtención de IP, MAC e interfaces y detección de dispositivos conectados.' },
-    { title: 'Digitalización de pirómetros industriales · en desarrollo', detail: 'Análisis de equipos con comunicación RS485 y diseño de una solución con ESP32-S3 para identificar cada equipo y consultar sus datos por red.' },
     { title: 'Emoticontrol — FEPRO BUAP 2024', detail: 'Aplicación web con MySQL que se integra con dispositivos por Bluetooth para registrar, consultar y visualizar el historial de datos.' }
   ] },
   { type: 'Formación', items: [
